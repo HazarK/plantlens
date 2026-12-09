@@ -5,6 +5,8 @@ Take a photo of a plant you own and get a structured check-in: what is visible, 
 
 Not a product and not deployed; it runs locally.
 
+More detail on the product thinking, tooling and architecture: [docs/details.md](docs/details.md).
+
 ## What I wanted to try
 
 - **Structured output from a vision model:** every answer follows a fixed JSON schema, validated with Zod before it is used.
